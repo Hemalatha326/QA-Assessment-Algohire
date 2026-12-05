@@ -1,0 +1,120 @@
+
+# PART 2 – EXPLORATORY TESTING
+
+# SESSION 2 – ADMIN AREA EXPLORATORY TESTING
+
+## 1. Session Details
+
+- **Application:** Shady Meadows B&B
+- **Testing Type:** Exploratory Testing
+- **Session:** 02
+- **Area:** Admin Area
+- **Duration:** 45–60 Minutes
+- **Tester:** Hemalatha
+
+## 2. Test Charter
+
+Explore the admin area of the Shady Meadows B&B application to understand the admin login functionality, input validations, error messages, and available administrative features.
+
+## 3. Testing Objectives
+
+- Verify that the admin login page loads correctly.
+- Explore username and password input fields.
+- Test login form validation.
+- Check the behaviour of invalid login attempts.
+- Observe error messages and application responses.
+- Identify unexpected behaviour.
+
+## 4. Test Scenarios
+
+| Test Case ID | Test Scenario | Expected Result |
+|---|---|---|
+| TC-01 | Open admin login page | Admin login page should load successfully |
+| TC-02 | Submit empty login form | Appropriate validation should be displayed |
+| TC-03 | Enter invalid username | Login should be rejected |
+| TC-04 | Enter invalid password | Login should be rejected |
+| TC-05 | Enter invalid username and password | Appropriate error message should be displayed |
+
+## 5. Test Execution and Observations
+
+### TC-01: Admin Login Page
+
+**Action:** Open the admin login page.
+
+**Expected Result:** Admin login page should load successfully.
+
+**Actual Result:** To be updated after testing.
+
+**Status:** Not Tested
+
+### TC-02: Empty Login Form
+
+**Action:** Click the login button without entering username and password.
+
+**Expected Result:** Validation message should be displayed or login should be prevented.
+
+**Actual Result:** To be updated after testing.
+
+**Status:** Not Tested
+
+### TC-03: Invalid Username
+
+**Action:** Enter an invalid username and attempt login.
+
+**Expected Result:** Login should be rejected.
+
+**Actual Result:** To be updated after testing.
+
+**Status:** Not Tested
+
+### TC-04: Invalid Password
+
+**Action:** Enter an invalid password and attempt login.
+
+**Expected Result:** Login should be rejected.
+
+**Actual Result:** To be updated after testing.
+
+**Status:** Not Tested
+
+### TC-05: Invalid Credentials
+
+**Action:** Enter invalid username and password.
+
+**Expected Result:** Appropriate error message should be displayed.
+
+**Actual Result:** To be updated after testing.
+
+**Status:** Not Tested
+
+## 6. Evidence
+
+### E-01: Admin Login Page
+
+Screenshot showing the admin login page.
+
+### E-02: Empty Login Validation
+
+Screenshot showing the response after submitting empty login fields.
+
+### E-03: Invalid Username
+
+Screenshot showing the response to an invalid username.
+
+### E-04: Invalid Password
+
+Screenshot showing the response to an invalid password.
+
+### E-05: Invalid Credentials
+
+Screenshot showing the response after submitting invalid credentials.
+
+## 7. Limitations
+
+Valid admin login credentials were not provided. Therefore, authenticated admin functionalities such as dashboard access, booking management, and room management could not be explored.
+
+## 8. Session Summary
+
+The admin login area will be explored through available login and validation scenarios. Further testing of authenticated admin functionalities requires valid credentials.
+
+**Note:** Actual results, screenshots, and test statuses will be updated based on testing observations.
