@@ -1,0 +1,133 @@
+# PART 1 – PRODUCT UNDERSTANDING
+---
+## Product Name: Shady Meadows B&B
+---
+## 1. Product Overview
+Shady Meadows B&B is an online bed and breakfast booking application. It allows customers to browse rooms, check availability, make reservations, and contact the owner.
+The application also provides an admin area where the owner can manage rooms, bookings, and customer messages.
+---
+## 2. Who Uses the Product?
+
+### 1. Guest / Customer
+**Main Goals:**
+- Browse available rooms.
+- View room details, prices, and facilities.
+- Check room availability.
+- Book a suitable room.
+- Contact the owner for enquiries.
+
+### 2. Returning Guest
+**Main Goals:**
+- Check room availability for another stay.
+- Make a new reservation.
+- Contact the owner for additional information.
+- Get accurate booking information.
+
+### 3. Owner / Admin
+**Main Goals:**
+- Add new rooms.
+- Update existing room details.
+- Delete rooms when required.
+- View and manage customer bookings.
+- Read and manage customer messages.
+- Manage website information and branding.
+---
+## 3. Core Application Flows
+
+### A. Browsing Rooms
+1. Guest opens the website.
+2. Navigates to the Rooms section.
+3. Views available room details.
+4. Checks room prices and facilities.
+5. Selects a suitable room.
+
+**Expected Result:** The guest should be able to view correct room information and select a suitable room.
+
+### B. Booking a Room
+1. Guest opens the booking section.
+2. Selects check-in and check-out dates.
+3. Checks room availability.
+4. Selects a room.
+5. Enters the required personal details.
+6. Submits the booking form.
+7. Receives the booking confirmation.
+
+**Expected Result:** The booking should be created successfully with correct guest details, room, and booking dates.
+
+### C. Contacting the Owner
+1. Guest opens the Contact Us section.
+2. Enters name and email address.
+3. Enters subject and message.
+4. Submits the contact form.
+5. Receives a submission confirmation.
+
+**Expected Result:** The message should be submitted successfully and should be available in the admin area.
+
+### D. Managing Rooms in the Admin Area
+1. Owner logs in to the admin area.
+2. Opens the room management section.
+3. Views existing rooms.
+4. Adds a new room or edits existing room details.
+5. Deletes a room when required.
+6. Saves the changes.
+
+**Expected Result:** Room information should be added, updated, or deleted correctly.
+
+### E. Managing Bookings in the Admin Area
+1. Owner logs in to the admin area.
+2. Opens the bookings section.
+3. Views customer reservations.
+4. Checks booking details.
+5. Manages booking information.
+
+**Expected Result:** The owner should be able to view and manage booking information accurately.
+
+### F. Managing Messages in the Admin Area
+
+1. Owner logs in to the admin area.
+2. Opens the messages section.
+3. Views customer messages.
+4. Opens and reads messages.
+5. Marks messages as read or unread.
+
+**Expected Result:** Customer messages should be displayed correctly, and their read/unread status should be updated.
+---
+## 4. Top 5 Business and Guest Risks
+
+| Rank | Risk | Business / Guest Impact |
+|:---:|---|---|
+| 1 | Incorrect room availability | Guests may book rooms that are already reserved, causing double bookings and customer dissatisfaction. |
+| 2 | Booking failure | Guests may be unable to complete reservations, resulting in lost business. |
+| 3 | Incorrect booking details | Wrong guest information or booking dates may create problems during check-in. |
+| 4 | Incorrect room details or pricing | Guests may receive misleading information and lose trust in the business. |
+| 5 | Contact messages not received | Important customer enquiries may be missed, resulting in lost booking opportunities. |
+---
+## 5. Assumptions
+
+1. Guests can browse rooms without logging in.
+2. Guests can check room availability by selecting dates.
+3. Booking forms contain mandatory fields.
+4. The owner has access to the admin area.
+5. The owner can add, edit, and delete room information.
+6. Customer bookings are stored in the application.
+7. Contact form submissions are available in the admin messages section.
+8. The application should prevent overlapping room reservations.
+These assumptions need to be verified by exploring the application.
+---
+## 6. Questions for the Product Owner
+
+1. Can guests book rooms without creating an account?
+2. How is room availability calculated?
+3. Can two guests book the same room for overlapping dates?
+4. What are the mandatory fields in the booking form?
+5. Is booking confirmation displayed immediately after submission?
+6. Can the owner cancel or modify an existing booking?
+7. What happens when the owner deletes a room that already has bookings?
+8. Are there any restrictions on check-in and check-out dates?
+9. How are customer messages notified to the owner?
+10. What should happen when a guest submits invalid information?
+---
+## 7. Conclusion
+Shady Meadows B&B is a hotel booking application that supports both customer activities and hotel administration.
+As a QA Engineer, my responsibility is to verify the core functionalities, identify potential defects, and ensure that guests can browse rooms, make reservations, and contact the owner without issues.
+I will focus on booking accuracy, room availability, data validation, and admin operations because these areas directly affect customer experience and business operations.
