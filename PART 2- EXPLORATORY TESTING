@@ -1,0 +1,51 @@
+
+# PART 2 – EXPLORATORY TESTING
+
+## Application
+Shady Meadows B&B
+
+**Website:** https://automationintesting.online/
+
+## 1. Objective
+
+The objective of exploratory testing is to explore the application, understand its functionality, identify unexpected behaviours, validate important features and discover potential defects.
+
+## 2. Testing Approach
+
+Three time-boxed exploratory testing sessions were planned and performed. Each session was conducted for 45–60 minutes using different testing charters and heuristics.
+
+The testing focused on guest booking functionality, API behaviour and admin functionality.
+
+## 3. Exploratory Testing Sessions
+
+### Session 1 – Guest Booking Exploration
+
+- **Duration:** 45–60 minutes
+- **Area:** Public Website – Guest Booking
+- **Focus:** Date validation, guest details, mobile number validation and booking price calculation.
+- **Heuristics:** SFDIPOT, Boundary Testing and State-based Testing.
+- **Detailed Report:** `Session-01-Guest-Booking.md`
+
+### Session 2 – API Exploration
+
+- **Duration:** 45–60 minutes
+- **Area:** Public Website – API Behaviour
+- **Focus:** Observing API requests and responses using browser Developer Tools and comparing API data with the information displayed on the website.
+- **Heuristics:** SFDIPOT, Data Validation and State-based Testing.
+- **Detailed Report:** `Session-02-API-Exploration.md`
+
+### Session 3 – Admin Area Exploration
+
+- **Duration:** 45–60 minutes
+- **Area:** Admin Panel
+- **Focus:** Admin login, room management and booking management.
+- **Heuristics:** SFDIPOT, CRUD Testing and State-based Testing.
+- **Detailed Report:** `Session-03-Admin-Exploration.md`
+
+## 4. Evidence
+
+Screenshots, screen recordings and relevant observations will be maintained as supporting evidence for each exploratory testing session.
+
+## 5. Overall Summary
+
+The exploratory testing sessions cover the public guest booking workflow, API behaviour and admin functionality. The objective is to identify unexpected application behaviour, validate data consistency, document defects and understand the overall application quality.
