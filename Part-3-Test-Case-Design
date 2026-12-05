@@ -1,0 +1,110 @@
+# PART 3 – TEST CASE DESIGN
+
+## 1. Project Information
+
+| Field | Details |
+|---|---|
+| Project Name | Shady Meadows B&B |
+| Application URL | https://automationintesting.online/ |
+| Document Name | Test Case Design |
+| Prepared By | Hemalatha A |
+| Role | QA Tester |
+| Date | 05 December 2026 |
+| Testing Type | Manual Testing |
+| Total Test Cases | 35 |
+| Automation Candidates | 8 |
+| Environment | Google Chrome – Windows |
+
+## 2. Modules Under Testing
+
+1. Home Page
+2. Room Management
+3. Booking Management
+4. Contact Management
+5. Admin Management
+
+## 3. Testing Scope
+
+### UI Testing
+- Verify page layout and alignment.
+- Verify visibility of buttons, images and form fields.
+- Verify responsive behaviour.
+- Verify consistency across pages.
+
+### UX Testing
+- Verify navigation and usability.
+- Verify validation messages.
+- Verify success and error feedback.
+- Verify recovery from user mistakes.
+
+### Functional Testing
+- Verify booking functionality.
+- Verify date validation.
+- Verify room availability.
+- Verify contact form submission.
+- Verify admin actions.
+
+### Integration Testing
+- Verify UI and API response consistency.
+- Verify booking data in the admin area.
+- Verify contact messages reach the admin area.
+
+### Non-Functional Testing
+- Verify keyboard accessibility.
+- Verify basic performance.
+- Verify browser compatibility.
+- Verify basic security behaviour.
+
+## 4. Test Case Distribution
+
+| Testing Layer | Number of Test Cases |
+|---|---:|
+| UI | 5 |
+| UX | 5 |
+| Functional | 17 |
+| Integration | 3 |
+| Non-Functional | 5 |
+| **Total** | **35** |
+
+## 5. Test Case Details
+
+The Excel spreadsheet contains 35 test cases with the following fields:
+
+1. Test Case ID
+2. Area
+3. Title
+4. Preconditions
+5. Steps
+6. Test Data
+7. Expected Result
+8. Priority (P0–P3)
+9. Type (Positive, Negative, Edge)
+10. Layer
+11. Automate First
+12. Automation Rationale
+
+## 6. Automation Selection
+
+Eight test cases have been selected for initial automation.
+
+| Test Case ID | Scenario | Automation Rationale |
+|---|---|---|
+| TC-011 | Booking with valid dates and guest details | Critical booking flow |
+| TC-012 | Check-out date validation | Important business rule |
+| TC-013 | Earlier check-out date validation | Prevents invalid reservations |
+| TC-017 | Room availability after booking | Prevents duplicate bookings |
+| TC-019 | Contact form submission | Important customer enquiry flow |
+| TC-022 | Admin login with incorrect credentials | Authentication security |
+| TC-023 | Admin access without authentication | Critical access control |
+| TC-026 | UI booking confirmation and API response | Verifies UI/API consistency |
+
+## 7. Deliverables
+
+- `Test_Cases.xlsx`
+- `README.md`
+
+## 8. Conclusion
+
+Designed 35 test cases for the Shady Meadows B&B website covering UI, UX, Functional, Integration and Non-Functional testing.
+
+Identified eight test cases for initial automation based on business criticality, repeatability and regression testing value.
